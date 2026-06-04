@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Responsive Design Assignment</title>
+</head>
+<body>
+    <!--Header Section-->
+    <header class="flex items-center justify-between mx-[20px] mt-[20px] md:mx-[60px] md:mt-[30px] xl:mx-[135px] xl:mt-[30px]">
+        <!--Logo-->
+        <div class="w-[70px] h-[70px]">
+            <img src="./images/Your logo here.png" alt="Logo">
+        </div>
+
+        <!--Hamburger Menu-->
+        <button class="w-[30px] h-[30px] flex flex-col justify-between cursor-pointer" aria-label="Open menu">
+            <span class="block bg-[#000000] h-[3px]"></span>
+            <span class="block bg-[#000000] h-[3px]"></span>
+            <span class="block bg-[#000000] h-[3px]"></span>
+        </button>
+    </header>
+
+    <main>
+        <!--Hero Section-->
+        <section id="heroSection" class="h-[493px] md:h-[334px] xl:h-[623px] bg-[#E9F4FF] mt-[30px] pt-[40px] md:flex md:flex-row md:gap-[6px] xl:gap-[34px] md:pt-[57px]">
+            <div class="mx-[20px] flex flex-col items-center md:items-start md:ml-[60px] xl:ml-[135px]">
+                <h2 class="text-[#1A2630] text-2xl font-bold text-center md:text-left md:text-[32px]/[140%] md:w-[354px] xl:text-[50px]/[140%] xl:w-[600px] xl:mt-[80px]">Crafting Visual Stories: Unleashing Creative Essence</h2>
+                <button class="w-[167px] h-[54px] bg-[#4361EE] mt-[20px] md:mt-[30px] xl:mt-[40px] rounded-[8px] flex items-center justify-center gap-[6px]">
+                    <span class="text-[#FFFFFF] text-lg font-bold">Let's talk</span>
+                    <img src="./images/arrow-right 2.png" alt="">
+                </button>
+            </div> 
+
+            <!--Hero and Row Count Image-->
+            <div class="mt-[44px] md:mt-0 flex justify-center relative">
+                <!--Hero Image-->
+                <img src="./images/woman-looking-color-palettes-medium-shot 1.png" alt="Hero Image" class="relative z-10 w-[286px] h-[291px] md:w-[279px] md:h-[284px] xl:w-[531px] xl:h-[576px] rounded-[15px]">
+                <!--Row Count Image-->
+                <img src="./images/Rows cont 1.png" alt="" class="absolute -top-[22px] left-1/2 -translate-x-[163px] xl:-translate-x-[285px] w-[92.5px] h-[92.5px] xl:w-[126.13px] xl:h-[126.13px]">
+            </div>  
+       
+        </section>
+
+
+        <!--Brand Identity Section-->
+        <section id="brandIdentitySection" class="bg-[#FFFFFF] text-center px-[20px] pt-[97px] pb-[70px] md:pt-[110px] md:pb-[184px] xl:pt-[153px] flex flex-col items-center">
+            <h2 class="text-[#1A2630] text-2xl/[150%] md:text-[32px]/[100%] xl:text-5xl/[100%] font-bold">Elevate Your Brand Identity</h2>
+            <p class="max-w-[335px] md:max-w-[648px] xl:max-w-[888px] mt-[30.4px] text-base/[170%] md:text-lg/[170%] xl:text-xl/[160%] text-[#1A2630] font-normal">Unlock the true potential of your brand. Our passionate team of creative experts is committed to delivering innovative and tailor-made solutions that elevate your brand to new heights.</p>
+            <div class="flex flex-col items-center xl:flex xl:flex-row xl:gap-[56px] xl:mt-[60px]">
+                <img src="./images/Img left.png" alt="Brand identity image" class="mt-[30px] md:mt-[40px] xl:mt-0 xl:w-[411px] xl:h-[381px]">
+                <div class="max-w-[335px] md:max-w-[648px] xl:max-w-[678px] mt-[30px] md:mt-[40px] xl:mt-0 text-base/[170%] xl:text-xl/[170%] text-[#4F5863] font-normal space-y-4 md:text-left">
+                    <p>We believe that a strong brand is the cornerstone of every successful business. We are a passionate team of branding experts dedicated to helping businesses like yours create a unique and compelling brand identity.</p>
+                    <p>With our extensive experience and deep understanding of brand strategy, design, and storytelling, we collaborate closely with our clients to craft brand experiences that resonate with their target audience. Our goal is to create brands that not only capture attention but also foster trust, loyalty, and recognition.</p>
+                </div>   
+            </div>
+        </section>
+
+        <!--Services Section-->
+        <section id="servicesSection" class="bg-[#E9F4FF] py-[40px] md:py-[60px] xl:py-[80px] px-[20px] md:px-[60px] flex flex-col items-center">
+            <h2 class="text-2xl/[150%] md:text-[32px]/[100%] font-bold text-center">Our Services</h2>
+
+            <div class="xl:flex xl:mt-[75px] xl:gap-[30px]"> 
+
+                <div class="flex flex-row mt-[40px] md:mt-[55px] xl:mt-0 gap-[20px] xl:gap-[30px]">
+                    <div class="relative">
+                        <img src="./images/Rectangle 34625252.png" alt="" class="md:w-[314px] xl:w-[270px] md:h-[320px]">
+                        <div class="absolute inset-0 text-[#FFFFFF] mx-[10px] md:mx-[30px]">
+                            <div class="flex items-center mt-[94px] md:mt-[214px] gap-[10px]">
+                                <img src="./images/Logo design icon 1.png" alt="">
+                                <h2 class="text-base/[100%] md:text-xl/[100%] font-bold">Logo design</h2>
+                            </div>
+                            <div class="flex items-center mt-[10px] md:mt-[20px] gap-[6px] md:gap-[10px]">
+                                <h2 class="text-[14px]/[100%] md:text-base/[100%] font-bold">Request a quote</h2>
+                                <img src="./images/arrow-right.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative">
+                        <img src="./images/Rectangle 34625252.png" alt="" class="md:w-[314px] md:h-[320px] block md:hidden">
+                        <img src="./images/Rectangle 34625257.png" alt="" class="hidden md:block h-[320px] xl:w-[270px]">
+                        <div class="absolute inset-0 text-[#FFFFFF] mx-[10px] md:mx-[30px]">
+                            <div class="flex items-center mt-[94px] md:mt-[214px] gap-[10px]">
+                                <img src="./images/Logo design icon 2.png" alt="">
+                                <h2 class="text-base/[100%] md:text-xl/[100%] font-bold">Development</h2>
+                            </div>
+                            <div class="flex items-center mt-[10px] md:mt-[20px] gap-[6px]  md:gap-[10px]">
+                                <h2 class="text-[14px]/[100%] md:text-base/[100%] font-bold">Request a quote</h2>
+                                <img src="./images/arrow-right.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-row mt-[20px] md:mt-[40px] xl:mt-0 gap-[20px] xl:gap-[30px]">
+                    <div class="relative">
+                        <img src="./images/Rectangle 34625252.png" alt="" class="md:w-[314px] md:h-[320px] block md:hidden">
+                        <img src="./images/Rectangle 34625258.png" alt="" class="hidden md:block h-[320px] xl:w-[270px]">
+                        <div class="absolute inset-0 text-[#FFFFFF] mx-[10px] md:mx-[30px]">
+                            <div class="flex items-center mt-[94px] md:mt-[214px] gap-[10px]">
+                                <img src="./images/Logo design icon 1.png" alt="">
+                                <h2 class="text-base/[100%] md:text-xl/[100%] font-bold">Ui/Ux Design</h2>
+                            </div>
+                            <div class="flex items-center mt-[10px] md:mt-[20px] gap-[6px]  md:gap-[10px]">
+                                <h2 class="text-[14px]/[100%] md:text-base/[100%] font-bold">Request a quote</h2>
+                                <img src="./images/arrow-right.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative">
+                        <img src="./images/Rectangle 34625252.png" alt="" class="md:w-[314px] md:h-[320px] md:gap-[10px] block md:hidden">
+                        <img src="./images/Rectangle 34625259.png" alt="" class="hidden md:block h-[320px] xl:w-[270px]">
+                        <div class="absolute inset-0 text-[#FFFFFF] mx-[10px] md:mx-[30px]">
+                            <div class="flex items-center mt-[82px] md:mt-[214px] gap-[10px]">
+                                <img src="./images/Logo design icon 2.png" alt="">
+                                <h2 class="text-base/[125%] md:text-xl/[100%] font-bold">Digital Marketing</h2>
+                        </div>
+                            <div class="flex items-center mt-[10px] md:mt-[20px] gap-[6px]">
+                                <h2 class="text-[14px]/[100%] md:text-base/[100%] font-bold">Request a quote</h2>
+                                <img src="./images/arrow-right.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+         
+            </div>
+
+            <div class="flex mt-[50px] hidden xl:flex gap-[30px]">
+                <div class="relative ">
+                    <img src="./images/Rectangle 34625260.png" alt="">
+                    <div class="absolute inset-0 text-[#FFFFFF] mx-[10px] md:mx-[30px] mt-[82px] md:mt-[214px] xl:mt-[212px]">
+                        <div class="flex items-center gap-[14px]">
+                            <img src="./images/Logo design icon_content.png" alt="">
+                            <h2 class="text-base/[125%] md:text-xl/[100%] font-bold">Content Writing</h2>
+                        </div>
+                        <div class="flex items-center mt-[10px] md:mt-[20px] gap-[10px]">
+                            <h2 class="text-[14px]/[100%] md:text-base/[100%]  font-bold">Request a quote</h2>
+                            <img src="./images/arrow-right.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <img src="./images/Rectangle 34625261.png" alt="">
+                    <div class="absolute inset-0 text-[#FFFFFF] mx-[10px] md:mx-[30px] mt-[82px] md:mt-[214px] xl:mt-[212px]">
+                        <div class="flex items-center gap-[14px]">
+                            <img src="./images/Logo design icon 1_email.png" alt="">
+                            <h2 class="text-base/[125%] md:text-xl/[100%] font-bold">Email Marketing</h2>
+                        </div>
+                        <div class="flex items-center mt-[10px] md:mt-[20px] gap-[10px]">
+                            <h2 class="text-[14px]/[100%] md:text-base/[100%]  font-bold">Request a quote</h2>
+                            <img src="./images/arrow-right.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <img src="./images/Rectangle 34625262.png" alt="">
+                    <div class="absolute inset-0 text-[#FFFFFF] mx-[10px] md:mx-[30px] mt-[82px] md:mt-[214px] xl:mt-[212px]">
+                        <div class="flex items-center gap-[14px]">
+                            <img src="./images/Logo design icon 1_motion.png" alt="">
+                            <h2 class="text-base/[125%] md:text-xl/[100%] font-bold">Motion Design</h2>
+                        </div>
+                        <div class="flex items-center mt-[10px] md:mt-[20px] gap-[10px]">
+                            <h2 class="text-[14px]/[100%] md:text-base/[100%]  font-bold">Request a quote</h2>
+                            <img src="./images/arrow-right.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <img src="./images/Rectangle 34625263.png" alt="">
+                    <div class="absolute inset-0 text-[#FFFFFF] mx-[10px] md:mx-[30px] mt-[82px] md:mt-[214px] xl:mt-[212px]">
+                        <div class="flex items-center gap-[14px]">
+                            <img src="./images/Logo design icon 1_print.png" alt="">
+                            <h2 class="text-base/[125%] md:text-xl/[100%] font-bold">Print Design</h2>
+                        </div>
+                        <div class="flex items-center mt-[10px] md:mt-[20px] gap-[10px]">
+                            <p class="text-[14px]/[100%] md:text-base/[100%]  font-bold">Request a quote</p>
+                            <img src="./images/arrow-right.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+           <button class="mt-[40px] md:mt-[50px] xl:mt-[60px] w-[182px] xl:w-[231px] h-[54px] rounded-[8px] bg-[#4361EE] flex items-center justify-center gap-[6px]">
+                <!--Mobile and Tablet-->
+                <span class="text-lg/[100%] font-bold text-[#FFFFFF] xl:hidden">View more</span>
+                <!--XL screens-->
+                <span class="hidden xl:inline text-lg/[100%] font-bold text-[#FFFFFF]">Request a Quote</span>
+                <img src="./images/arrow-right 2.png" alt="">
+            </button>
+
+        </section>
+
+        <!--Success Stories Section-->
+        <section id="successStories" class="py-[70px] md:py-[100px] xl:py-[130px] flex flex-col items-center">
+            <h2 class="text-2xl/[150%] text-[#1A2630] text-center font-bold md:text-[32px]/[100%] xl:text-5xl/[100%]">Happy stories of our clients</h2>
+            
+            <!--Testimonies Card-->
+            <div class="mt-[40px] md:mt-[50px] xl:mt-[82px] flex items-center gap-[26px] xl:gap-[40px]">
+
+                <!-- Left Arrow -->
+                <button class="hidden md:flex bg-[#F4F6FE] w-[50px] h-[50px] rounded-full flex items-center justify-center">
+                    <img src="./images/arrow-left-short.png" class="w-[26px] h-[26px]" alt="Left Arrow Button">
+                </button>
+
+                <!--Testimonies-->
+                <div class="w-[335px] md:w-[482px] xl:w-[970px] bg-[#F4F6FE] pt-[40px] xl:pt-[58px] flex flex-col items-center xl:flex-row xl:gap-[63px] rounded-[15px]">
+                    <img src="./images/Img left 2.png" alt="" class="md:w-[288px] xl:ml-[40px] xl:pb-[58px]">
+                    <div class="flex flex-col items-center xl:items-start xl:gap-[20px] text-[#4F5863] ">
+                        <img src="./images/“.png" alt="" class="mt-[40px] md:mt-[50px] xl:mt-0">
+                        <p class="w-[295px] md:w-[422px] mx-[20px] mt-[20px] mb-[30px] md:mb-[40px] text-lg/[170%] md:text-xl/[170%] font-normal text-center xl:hidden">With our extensive experience and deep understanding of brand strategy, design, and storytelling, we collaborate closely with our clients to craft brand experiences that resonate with their target audience. Our goal is to create brands that not only capture attention but also foster trust, loyalty, and recognition.</p>
+                        <p class="hidden xl:flex w-[539px] text-left text-xl/[170%] mb-[98px]">Their design process is really unique. They collaborated with us on our project. The communication was simple and transparent. They have a talented team of designer who understands the insights very clearly and continues to push their efforts.</p>
+                    </div>
+                </div>
+
+                <!-- Right Arrow -->
+                <button class="hidden md:flex bg-[#F4F6FE] w-[50px] h-[50px] rounded-full flex items-center justify-center">
+                    <img src="./images/arrow-right-short.png" class="w-[26px] h-[26px]" alt="Right Arrow Button">
+                </button>
+            </div>
+
+            <!--Slider Pagination-->            
+            <div class="flex items-center justify-center gap-2 mt-[30px]">
+                <button class="w-2 h-2 rounded-full bg-[#D9D9D9]" aria-label="Go to slide 1"></button>
+                <button class="w-2 h-2 rounded-full bg-[#4C526A]" aria-label="Go to slide 2"></button>
+                <button class="w-2 h-2 rounded-full bg-[#D9D9D9]" aria-label="Go to slide 3"></button>
+            </div>
+        </section>
+
+
+        <!--Contact Section-->
+        <section id="contactSection" class="relative ">
+            <!--Contact us-->
+            <h2 class="text-2xl/[150%] md:text-[32px]/[100%] xl:text-5xl/[100%] text-[#1A2630] font-bold text-center">Contact us today</h2>
+            
+            <div class="px-[20px] md:px-[60px] xl:px-[135px] pt-[40px] md:pt-[60px] mt-[40px] md:mt-[50px] xl:mt-[75px] bg-[#E9F4FF] h-[858px] md:h-[798px] xl:h-[568px] xl:flex flex-row gap-[312px]">
+                <div class="flex flex-col gap-[30px] md:gap-[40px] xl:mt-[82px]">
+                    <div class="flex flex-col gap-[30px] md:flex-row xl:flex-col xl:gap-[40px]">
+                        
+                        <!--office Address-->
+                        <div>
+                            <div class="flex items-center gap-[16px]">
+                                <div class="w-[40px] h-[40px] bg-[#FFFFFF] flex items-center justify-center rounded-[4px]">
+                                    <img src="./images/location.png" alt="">
+                                </div>
+                                <span class="text-2xl/[100%] text-[#1A2630] font-normal">Office Address:</span>
+                            </div>
+                            <p class="mt-[8px] text-lg/[100%] ml-[58px] text-[#4F5863]">66 Road Broklyn Street, 600</p>
+                        </div>
+
+                        <!--Contact No:-->
+                        <div class="md:ml-[107px] xl:ml-0">
+                            <div class="flex items-center gap-[16px]">
+                                <div class="w-[40px] h-[40px] bg-[#FFFFFF] flex items-center justify-center rounded-[4px]">
+                                    <img src="./images/call.png" alt="">
+                                </div>
+                                <span class="text-2xl/[100%] text-[#1A2630] font-normal">Contact No</span>
+                            </div>
+                            <p class="mt-[8px] text-lg/[100%] ml-[58px] text-[#4F5863]">(509) 562-1912</p>
+                        </div>
+                    </div>  
+
+                    <!--Contact Email-->
+                    <div>
+                        <div class="flex items-center gap-[16px]">
+                            <div class="w-[40px] h-[40px] bg-[#FFFFFF] flex items-center justify-center rounded-[4px]">
+                                <img src="./images/sms.png" alt="">
+                            </div>
+                            <span class="text-2xl/[100%] text-[#1A2630] font-normal">Email</span>
+                        </div>
+                        <p class="mt-[8px] text-lg/[100%] ml-[58px] text-[#4F5863]">contact@creativedesign.com</p>
+                    </div>             
+                </div>
+                
+
+                <!--Contact Form-->
+                <form class="bg-[#FFFFFF] shadow-[0_8px_16px_0_#0000001A] mt-[50px] xl:mt-0 px-[20px] py-[30px] md:py-[40px] md:pl-[40px] md:pr-[49px] flex flex-col gap-[20px] rounded-[15px] md:mx-[39px] xl:mx-0 xl:w-full xl:h-[564px]">
+                    <div class="flex flex-col gap-[18px]">
+                        <label for="name" class="text-base/[100%] text-[#1A2630] font-normal">Name*</label>
+                        <input id="name" type="text" placeholder="Your name here" class="border border-[#E2E7ED] rounded-[6px] h-[48px] px-4 outline-none placeholder-transparent xl:placeholder-[#9AA5B3]">
+                    </div>
+
+                    <div class="flex flex-col gap-[18px]">
+                        <label for="email" class="text-base/[100%] text-[#1A2630] font-normal">Email*</label>
+                        <input id="email" type="email" placeholder="Your email here" class="border border-[#E2E7ED] rounded-[6px] h-[48px] px-4 outline-none placeholder-transparent xl:placeholder-[#9AA5B3]">
+                    </div>
+
+                    <div class="flex flex-col gap-[18px]">
+                        <label for="companyname" class="text-base/[100%] text-[#1A2630] font-normal">Company Name</label>
+                        <input id="companyname" type="text" placeholder="Company name" class="border border-[#E2E7ED] rounded-[6px] h-[48px] px-4 outline-none placeholder-transparent xl:placeholder-[#9AA5B3]">
+                    </div>
+
+                    <div class="flex flex-col gap-[18px]">
+                        <label for="phoneno" class="text-base/[100%] text-[#1A2630] font-normal">Phone No*</label>
+                        <input id="phoneno" type="text" placeholder="Phone no" class="border border-[#E2E7ED] rounded-[6px] h-[48px] px-4 outline-none placeholder-transparent xl:placeholder-[#9AA5B3]">
+                    </div>
+
+                    <button class="w-[152px] h-[54px] xl:py-4 bg-[#4361EE] mt-[10px] rounded-[8px] flex items-center justify-center gap-[6px]">
+                        <span class="text-[#FFFFFF] text-lg font-bold">Submit</span>
+                        <img src="./images/arrow-right 2.png" alt="">
+                    </button>            
+                </form>         
+            </div>                     
+        </section>
+
+        <!--Stay Updated Section-->
+        <section id="blogsSection" class="bg-[#FFFFFF] px-[20px] md:px-[60px] xl:px-[135px] pt-[116px] md:pt-[156px] xl:pt-[186px] pb-[70px] md:pb-[100px] xl:pb-[130px] flex flex-col items-center">
+            <h2 class="text-2xl/[150%] md:text-[32px]/[100%] xl:text-5xl/[100%] text-[#1A2630] font-bold">Stay updated with blogs</h2>
+
+            <div class="md:flex md:gap-[20px] md:mt-[50px] xl:mt-[70px]">
+                <!--Blog 1-->
+                <div class="bg-[#E9F4FF] mt-[40px] md:mt-0 pb-[20px] rounded-[15px] md:flex-1 xl:flex-1">
+                    <img src="./images/Rectangle 34625269.png" alt="" class="w-full h-auto">
+                    <p class="text-xl/[150%] xl:text-2xl/[140%] text-[#1A2630] font-normal mt-[20px] mx-[20px]">Basic rule of running web agency business</p>
+                    <a href="" class="mt-[20px] ml-[20px] flex gap-[10px] text-[#4361EE] text-base/[100%]">
+                        <span>Read more</span>
+                        <img src="./images/arrow-right 3.png" alt="">
+                    </a>
+                </div>
+
+                <!--Blog 2-->
+                <div class="bg-[#E9F4FF] mt-[40px] md:mt-0 pb-[20px] rounded-[15px] md:flex-1 xl:flex-1">
+                    <img src="./images/Rectangle 34625271.png" alt="" class="w-full h-auto">
+                    <p class="text-xl/[150%] xl:text-2xl/[140%] text-[#1A2630] font-normal mt-[20px] mx-[20px]">Understanding different types of Marketing data</p>
+                    <a href="" class="mt-[20px] ml-[20px] flex gap-[10px] text-[#4361EE] text-base/[100%]">
+                        <span>Read more</span>
+                        <img src="./images/arrow-right 3.png" alt="">
+                    </a>
+                </div>
+
+                <!--Blog 3-->
+                <div class="bg-[#E9F4FF] mt-[40px] md:mt-0 pb-[20px] rounded-[15px] md:flex-1 hidden xl:block xl:flex-1">
+                    <img src="./images/Rectangle 34625273.png" alt="" class="w-full h-[238px]">
+                    <p class="text-xl/[150%] xl:text-2xl/[140%] text-[#1A2630] font-normal mt-[20px] mx-[20px]">Understanding the users need to grow your business</p>
+                    <a href="" class="mt-[20px] ml-[20px] flex gap-[10px] text-[#4361EE] text-base/[100%]">
+                        <span>Read more</span>
+                        <img src="./images/arrow-right 3.png" alt="">
+                    </a>
+                </div>
+            </div>
+            
+            <button class="w-[161px] h-[54px] bg-[#4361EE] mt-[40px] md:mt-[50px] rounded-[8px] flex items-center justify-center gap-[6px]">
+                <span class="text-[#FFFFFF] text-lg/[100%] font-bold py-4">View All</span>
+                <img src="./images/arrow-right 2.png" alt="">
+            </button> 
+
+         </section>
+
+    </main>
+
+    <!--Footer Section-->
+    <footer id="footerSection" class="bg-[#03071B] px-[20px] pt-[30px] pb-[20px] md:pt-[50px] md:pb-[20px] md:pl-[60px] md:pr-[88px] xl:px-[135px] xl:pt-[60px] xl:pb-[20px] text-[#F5F5F5]">
+        <div class="md:flex md:flex-row md:gap-[100px]"> 
+            
+            <!--Logo and Socials-->
+            <div class="flex flex-row items-center gap-[31px] md:flex-col">
+                <img src="./images/Your logo here.png" alt="">
+                <div class="flex gap-[18px]">
+                    <img src="./images/dribbble.png" alt="">
+                    <img src="./images/behance.png" alt="">
+                    <img src="./images/instagram.png" alt="">
+                    <img src="./images/linkedin.png" alt="">
+                </div>
+            </div>
+
+            <!--Contact and Explore Navigation Desktop Only-->
+            <div class="hidden xl:flex flex-row gap-[71px]"> 
+                <!--Contact-->
+                <div class="mt-[40px] md:mt-0 flex flex-col gap-[20px]">
+                    <h1 class="text-xl/[100%] font-bold">Contact</h1>
+                    <div class="flex items-center gap-[10px] text-base/[100%]">
+                        <img src="./images/location 2.png" alt="">
+                        <p>66 Road Broklyn Street, 600</p>
+                    </div>
+
+                    <div class="flex items-center gap-[10px] text-base/[100%]">
+                        <img src="./images/call 2.png" alt="">
+                        <p>(509) 562-1912</p>
+                    </div>
+
+                    <div class="flex items-center gap-[10px] text-base/[100%]">
+                        <img src="./images/sms 2.png" alt="">
+                        <p>contact@creativedesign.com</p>
+                    </div>
+                </div>
+
+                <!--Explore Navigation-->
+                <nav class="mt-[40px] md:mt-0">
+                    <h1 class="text-xl/[100%] font-bold">Explore</h1>
+                    <ul class="flex flex-col gap-[16px] mt-[20px] text-base/[100%]">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Our Team</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Career</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </nav>
+            </div>
+              
+            <div>
+                <h1 class="text-xl/[100%] font-bold mt-[40px] md:mt-0">Subscribe to our Newsletter</h1>
+                <div class="mt-[20px] flex flex-col gap-[18px]">
+                    <label for="email">Email*</label>
+                    <input type="email" id="email" class="border border-[#7B7C82] rounded-[6px] h-[48px] px-4 outline-none md:w-[370px]">
+                </div>
+                <p class="text-[13px]/[100%] font-normal mt-[14px]">By subscribing you agree to our Terms & Conditions</p>
+                <button class="w-[150px] h-[46px] bg-[#4361EE] mt-[20px] rounded-[8px] flex items-center justify-center gap-[6px]">
+                    <span class="text-[#FFFFFF] text-lg/[100%] font-bold py-4">Subscribe</span>
+                    <img src="./images/arrow-right 2.png" alt="">
+                </button> 
+            </div>
+        </div>
+            
+        <!--Contact and Explore Navigation Mobile and Tablet Only-->
+        <div class="md:flex flex-row gap-[105px] mt-[50px] xl:hidden"> 
+            <!--Contact-->
+            <div class="mt-[40px] md:mt-0 flex flex-col gap-[20px]">
+                <h1 class="text-xl/[100%] font-bold">Contact</h1>
+                <div class="flex items-center gap-[10px] text-base/[100%]">
+                    <img src="./images/location 2.png" alt="">
+                    <p>66 Road Broklyn Street, 600</p>
+                </div>
+
+                <div class="flex items-center gap-[10px] text-base/[100%]">
+                    <img src="./images/call 2.png" alt="">
+                    <p>(509) 562-1912</p>
+                </div>
+
+                <div class="flex items-center gap-[10px] text-base/[100%]">
+                    <img src="./images/sms 2.png" alt="">
+                    <p>contact@creativedesign.com</p>
+                </div>
+            </div>
+
+            <!--Explore Navigation-->
+            <nav class="mt-[40px] md:mt-0">
+                <h1 class="text-xl/[100%] font-bold">Explore</h1>
+                <ul class="flex flex-col gap-[16px] mt-[20px] text-base/[100%]">
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Our Team</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Career</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <!--Copyright-->
+        <p class="text-[14px]/[100%] text-center font-normal mt-[50px]">© 2023 Creative Design Agency, All Rights Reserved</p>
+    </footer>
+</body>
+</html>
